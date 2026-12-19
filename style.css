@@ -1,1 +1,211 @@
+/* ===================================
+   ROSHAN RAUT - PROFESSIONAL PORTFOLIO
+   BIM Automation | Digital Engineering
+=================================== */
 
+:root {
+    --primary: #071426;
+    --secondary: #0d2038;
+    --accent: #00d9ff;
+    --text: #ffffff;
+    --muted: #b8c8d9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--primary);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Navigation */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(7, 20, 38, 0.95);
+    border-bottom: 1px solid rgba(0, 217, 255, 0.2);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 8%;
+    background:
+        radial-gradient(
+            circle at center,
+            #12395b 0%,
+            #071426 70%
+        );
+}
+
+.hero-content {
+    max-width: 900px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 70px);
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero h2 {
+    font-size: clamp(18px, 3vw, 26px);
+    color: var(--accent);
+    margin-bottom: 25px;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: var(--accent);
+    color: var(--primary);
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 217, 255, 0.3);
+}
+
+/* Sections */
+
+.section {
+    padding: 90px 8%;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.section-title span {
+    color: var(--accent);
+}
+
+/* Project Cards */
+
+.project-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--secondary);
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid rgba(0, 217, 255, 0.15);
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-card h3 {
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: var(--muted);
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #050e1a;
+    color: var(--muted);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    .btn,
+    .project-card {
+        transition: none;
+    }
+}
